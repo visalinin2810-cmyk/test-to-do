@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java script</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="container">
+    <h2>To-do</h2>
+
+    <div class="input-section">
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button class="add-btn" onclick="addTask()">Add tasks</button>
+    </div>
+
+    <h3>Tasks</h3>
+    <ul id="taskList"></ul>
+
+    <div class="finished-section">
+        <h3>Finished Tasks</h3>
+        <p id="finishedList"></p>
+    </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
